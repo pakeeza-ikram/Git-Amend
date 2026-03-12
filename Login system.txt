@@ -1,0 +1,2 @@
+The user concept "Git Amend" has been half done and half on the path with pratical work.
+The current concept of amending is fully covered , with all its pratical work.
